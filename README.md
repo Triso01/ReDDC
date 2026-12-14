@@ -37,7 +37,7 @@ Choose the one Gerber (_with_silkscreen includes the component labels, while the
 
 <img width="1041" height="990" alt="image" src="https://github.com/user-attachments/assets/19ec0d0e-7929-4fb5-a1c8-f985787fa909" />
 
-### When you have the pards:
+### When you have the parts:
 Assemble, and flash it with the firmware from the folder, BlueJay on the left one with the pads named x_BL and IO_firmware on the right one with the pads x_IO. (WIP)
 
 
