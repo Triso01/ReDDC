@@ -31,10 +31,13 @@ It works with 5x6mm mosfets driven by a JSM6288Q (a FD6288Q clone) wich is contr
 <img width="3600" height="2272" alt="Blatt-01" src="https://github.com/user-attachments/assets/dc34466c-da23-4189-91bd-c551863fde60" />
 
 ## How to build it:
+
+### Ordering the PCB:
 Choose the one Gerber (_with_silkscreen includes the component labels, while the version without the extension has only the essential silkscreen elements) you like and select following things in JLCPCB (you can change the color):
 
 <img width="1041" height="990" alt="image" src="https://github.com/user-attachments/assets/19ec0d0e-7929-4fb5-a1c8-f985787fa909" />
 
+### When you have the pards:
 Assemble, and flash it with the firmware from the folder, BlueJay on the left one with the pads named x_BL and IO_firmware on the right one with the pads x_IO. (WIP)
 
 
@@ -51,6 +54,8 @@ Assemble, and flash it with the firmware from the folder, BlueJay on the left on
 | Diodes and NPN transistor | 4 | $0.17 |
 | PCB | 1 | $13 |
 | **Total** | **86** | **$21.57** |
+
+You will need a flasher supporting the Silicon Labs C2 protocol, an Arduino Nano/Uno will work well.
 
 
 
