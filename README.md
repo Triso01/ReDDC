@@ -3,7 +3,7 @@ An overpowerd replacement board for Laing DDC3(.1) pumps
 ## Caution: It is not tested yet, use it at your own risk!
 
 ### Why have I made it?
-I made this PCB, because I bought a DDC3.1 Pump, but it didnt work and I need a project for shipmas (a Hack Club YSWS)
+I made this PCB, because I bought a DDC3.1 Pump, but it didnt work and I need a project for shipmas (a Hack Club YSWS) and had some parts left from old projects.
 
 ### What is on the board?
 It works with 5x6mm mosfets driven by a JSM6288Q (a FD6288Q clone) wich is controlled with Bluejay on an EFM8BB21. It will support the PCs 25kHz and Tacho signals (with code written in assembly running on another EFM8BB21)
@@ -29,4 +29,28 @@ It works with 5x6mm mosfets driven by a JSM6288Q (a FD6288Q clone) wich is contr
 
 
 <img width="3600" height="2272" alt="Blatt-01" src="https://github.com/user-attachments/assets/dc34466c-da23-4189-91bd-c551863fde60" />
+
+## How to build it:
+Choose the one Gerber (_with_silkscreen includes the component labels, while the version without the extension has only the essential silkscreen elements) you like and select following things in JLCPCB (you can change the color):
+
+<img width="1041" height="990" alt="image" src="https://github.com/user-attachments/assets/19ec0d0e-7929-4fb5-a1c8-f985787fa909" />
+
+Assemble it and flash it with the firware from the folder. (WIP)
+
+
+### BOM:
+
+| Component | Qty | Cost (USD) |
+|---|---:|---:|
+| Resistors | 50 | $0.06 |
+| Capacitors | 21 | $0.76 |
+| MOSFETs | 6 | $5.17 |
+| Microcontrollers | 2 | $1.82 |
+| Gate driver | 1 | $0.48 |
+| Voltage regulator | 1 | $0.11 |
+| Diodes and NPN transistor | 4 | $0.17 |
+| PCB | 1 | $13 |
+| **Total** | **86** | **$21.57** |
+
+
 
