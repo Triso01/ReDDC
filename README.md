@@ -1,2 +1,26 @@
 # ReDDC
 An overpowerd replacement board for Laing DDC3(.1) pumps
+## Caution: It is not tested yet, use it at your own risk!
+
+##PCB pictures:
+
+<img width="1768" height="1768" alt="Oberseite" src="https://github.com/user-attachments/assets/6a0fae5a-d7cb-4df3-bfdc-40ecf93a338b" />
+
+
+<img width="1768" height="1768" alt="Unterseite" src="https://github.com/user-attachments/assets/d8a675ba-99cf-42b2-a1fe-abf3e8cacdd1" />
+
+
+<img width="1733" height="1800" alt="01-F_Cu" src="https://github.com/user-attachments/assets/3d00b0ba-41ce-4c2c-b817-9e1a96720bc7" />
+
+
+<img width="1733" height="1800" alt="02-In1_Cu" src="https://github.com/user-attachments/assets/5b9ab307-9494-4a74-9d04-19f66ac93c52" />
+
+
+<img width="1733" height="1800" alt="03-In2_Cu" src="https://github.com/user-attachments/assets/2f624d0b-e390-49bd-83ec-fd38dbc3453a" />
+
+
+<img width="1733" height="1800" alt="04-B_Cu" src="https://github.com/user-attachments/assets/b8ed89aa-967d-479f-b1ca-9afd856ac965" />
+
+
+<img width="3600" height="2272" alt="Blatt-01" src="https://github.com/user-attachments/assets/dc34466c-da23-4189-91bd-c551863fde60" />
+
