@@ -10,25 +10,25 @@ It works with 5x6mm mosfets driven by a JSM6288Q (a FD6288Q clone) wich is contr
 
 ## PCB pictures:
 
-<img width="1768" height="1768" alt="Oberseite" src="https://github.com/user-attachments/assets/6a0fae5a-d7cb-4df3-bfdc-40ecf93a338b" />
+![Top side](images/Oberseite.png)
 
 
-<img width="1768" height="1768" alt="Unterseite" src="https://github.com/user-attachments/assets/d8a675ba-99cf-42b2-a1fe-abf3e8cacdd1" />
+![Bottom side](images/Unterseite.png)
 
 
-<img width="1733" height="1800" alt="01-F_Cu" src="https://github.com/user-attachments/assets/3d00b0ba-41ce-4c2c-b817-9e1a96720bc7" />
+![Front copper](images/01-F_Cu.png)
 
 
-<img width="1733" height="1800" alt="02-In1_Cu" src="https://github.com/user-attachments/assets/5b9ab307-9494-4a74-9d04-19f66ac93c52" />
+![Inner copper layer 1](images/02-In1_Cu.png)
 
 
-<img width="1733" height="1800" alt="03-In2_Cu" src="https://github.com/user-attachments/assets/2f624d0b-e390-49bd-83ec-fd38dbc3453a" />
+![Inner copper layer 2](images/03-In2_Cu.png)
 
 
-<img width="1733" height="1800" alt="04-B_Cu" src="https://github.com/user-attachments/assets/b8ed89aa-967d-479f-b1ca-9afd856ac965" />
+![Back copper](images/04-B_Cu.png)
 
 
-<img width="3600" height="2272" alt="Blatt-01" src="https://github.com/user-attachments/assets/dc34466c-da23-4189-91bd-c551863fde60" />
+![Schematic](images/Blatt-01.png)
 
 ## How to build it:
 
@@ -56,6 +56,3 @@ Assemble, and flash it with the firmware from the folder, BlueJay on the left on
 | **Total** | **86** | **$21.57** |
 
 You will need a flasher supporting the Silicon Labs C2 protocol, an Arduino Nano/Uno will work well.
-
-
-

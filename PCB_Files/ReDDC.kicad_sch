@@ -8738,7 +8738,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at 6.35 -57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8898,7 +8898,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at 17.78 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -10024,7 +10024,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at 6.35 -15.24 0)
 			(hide yes)
 			(show_name no)
@@ -10287,7 +10287,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at -3.81 -15.24 0)
 			(hide yes)
 			(show_name no)
@@ -10447,7 +10447,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at -3.81 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -10767,7 +10767,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at -15.24 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -11335,7 +11335,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at 17.78 -15.24 0)
 			(hide yes)
 			(show_name no)
@@ -11814,7 +11814,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at -3.81 -57.15 0)
 			(hide yes)
 			(show_name no)
@@ -12133,7 +12133,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at -15.24 -57.15 0)
 			(hide yes)
 			(show_name no)
@@ -12454,7 +12454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at -15.24 -15.24 0)
 			(hide yes)
 			(show_name no)
@@ -13622,7 +13622,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at 17.78 -57.15 0)
 			(hide yes)
 			(show_name no)
@@ -15660,7 +15660,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:Kontakt_3x2_NPTH_1x2"
+		(property "Footprint" "EasyEDA:Kantenkontakt_3x2_R05_Versatz_1p05"
 			(at 6.35 19.05 0)
 			(hide yes)
 			(show_name no)
