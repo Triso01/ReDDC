@@ -6,7 +6,7 @@ An overpowerd replacement board for Laing DDC3(.1) pumps
 I made this PCB, because I bought a DDC3.1 Pump, but it didnt work and I need a project for shipmas (a Hack Club YSWS) and had some parts left from old projects.
 
 ### What is on the board?
-It works with 5x6mm mosfets driven by a JSM6288Q (a FD6288Q clone) wich is controlled with Bluejay on an EFM8BB21. It will support the PCs 25kHz and Tacho signals (with code written in assembly running on another EFM8BB21)
+It works with 5x6mm mosfets driven by a JSM6288Q (a FD6288Q clone) wich is controlled with Bluejay on an EFM8BB21. It will support the PCs 25kHz and Tacho signals (with code written in C running on another EFM8BB21)
 
 ## PCB pictures:
 
