@@ -3245,12 +3245,6 @@
 		(uuid "00197ee5-90f0-4274-9e38-70efca9e84ae")
 	)
 	(junction
-		(at 60.96 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "007dc121-aafa-40aa-bb08-c52784a45b47")
-	)
-	(junction
 		(at 128.27 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3267,6 +3261,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0c07c4fc-a096-49f8-b19c-599259a46f50")
+	)
+	(junction
+		(at 60.96 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0da91366-8249-4066-8bb3-fff24a4a97aa")
 	)
 	(junction
 		(at 190.5 64.77)
@@ -3563,6 +3563,12 @@
 		(uuid "bbaa624a-bcc5-4b31-8440-a3817c484ea7")
 	)
 	(junction
+		(at 72.39 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf0b36c4-1e8a-4dac-944a-80e6162ad162")
+	)
+	(junction
 		(at 34.29 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3627,12 +3633,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dd2b79ac-bfcc-4d90-bd22-a7cd817e4c34")
-	)
-	(junction
-		(at 72.39 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dd5c5f70-bcb4-4847-bb70-b3a47cd1e697")
 	)
 	(junction
 		(at 199.39 97.79)
@@ -3960,7 +3960,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 35.56) (xy 81.28 35.56)
+			(xy 43.18 35.56) (xy 60.96 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4117,16 +4117,6 @@
 			(type default)
 		)
 		(uuid "36479f1a-c92d-45ca-98f2-e9135342940e")
-	)
-	(wire
-		(pts
-			(xy 72.39 96.52) (xy 78.74 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37e7eaae-3118-4e9d-869e-485aa664682b")
 	)
 	(wire
 		(pts
@@ -4330,6 +4320,26 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 35.56) (xy 81.28 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58c665f6-a36c-485d-abf4-e1a7f7023e78")
+	)
+	(wire
+		(pts
+			(xy 73.66 104.14) (xy 72.39 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59474485-d23c-4afd-8d70-13ece4e6d79e")
+	)
+	(wire
+		(pts
 			(xy 200.66 38.1) (xy 200.66 40.64)
 		)
 		(stroke
@@ -4517,16 +4527,6 @@
 			(type default)
 		)
 		(uuid "6eca984c-ad7f-4573-a3af-9f03eed289bf")
-	)
-	(wire
-		(pts
-			(xy 43.18 35.56) (xy 60.96 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7064eda0-be82-4036-b9b8-11da1915376a")
 	)
 	(wire
 		(pts
@@ -5060,6 +5060,16 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 96.52) (xy 78.74 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe0010d-cf89-4ca7-a98c-1fd2bd6c0186")
+	)
+	(wire
+		(pts
 			(xy 120.65 86.36) (xy 120.65 88.9)
 		)
 		(stroke
@@ -5457,16 +5467,6 @@
 			(type default)
 		)
 		(uuid "d8288aa6-0400-475b-ae28-be067059457e")
-	)
-	(wire
-		(pts
-			(xy 73.66 104.14) (xy 72.39 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8451b85-e60f-47e5-a8e1-2904674fcbfb")
 	)
 	(wire
 		(pts
@@ -7502,89 +7502,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 60.96 31.75 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1a7b15b4-f82d-401f-9655-a7bce5f92b5c")
-		(property "Reference" "R51"
-			(at 63.5 33.0201 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kOhm"
-			(at 63.5 30.4801 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 59.182 31.75 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 60.96 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9c1d8ec-05f5-412a-b4ae-16d6078e5b3e")
-		)
-		(pin "2"
-			(uuid "b4fa4623-a8bf-4549-aec1-bf11564bdaa3")
-		)
-		(instances
-			(project "ReDDC"
-				(path "/bcbc40d7-fb2b-41a7-b279-0ddd126cbee8"
-					(reference "R51")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "2026-05-09_04-48-07:EFM8BB21F16G-C-QFN20R")
 		(at 25.4 93.98 90)
 		(unit 1)
@@ -8254,6 +8171,88 @@
 			(project "ReDDC"
 				(path "/bcbc40d7-fb2b-41a7-b279-0ddd126cbee8"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 60.96 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "268e2e20-bb7b-4f6e-b95a-235b91cb1d60")
+		(property "Reference" "R48"
+			(at 63.5 30.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kOhm"
+			(at 63.5 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 59.182 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 60.96 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20d56b93-7ad7-48d5-b9fa-0c69447870fa")
+		)
+		(pin "2"
+			(uuid "cb5f7805-5a7f-40f5-9ee0-e5ab4435ddca")
+		)
+		(instances
+			(project "ReDDC"
+				(path "/bcbc40d7-fb2b-41a7-b279-0ddd126cbee8"
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -9823,6 +9822,89 @@
 			(project "ReDDC"
 				(path "/bcbc40d7-fb2b-41a7-b279-0ddd126cbee8"
 					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 72.39 100.33 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4f3b2641-0889-40b4-9ef2-e5966fa8faee")
+		(property "Reference" "R51"
+			(at 74.93 101.6001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10kOhm"
+			(at 74.93 99.0601 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+			(at 70.612 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 72.39 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce1c65fd-1a91-45ff-ad75-6d6f98b73ce8")
+		)
+		(pin "2"
+			(uuid "79599f0d-a042-4ccc-bd4f-17626adc0ee5")
+		)
+		(instances
+			(project "ReDDC"
+				(path "/bcbc40d7-fb2b-41a7-b279-0ddd126cbee8"
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -14391,88 +14473,6 @@
 			(project "ReDDC"
 				(path "/bcbc40d7-fb2b-41a7-b279-0ddd126cbee8"
 					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 72.39 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c6afd035-ca38-4dc4-83ab-ea52a2d25208")
-		(property "Reference" "R48"
-			(at 74.93 99.0599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10kOhm"
-			(at 74.93 101.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
-			(at 70.612 100.33 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 72.39 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bc17fe2b-4c3c-495b-9303-bf97658a333b")
-		)
-		(pin "2"
-			(uuid "fdbc887f-7321-42fd-a2bd-49ca454c90b2")
-		)
-		(instances
-			(project "ReDDC"
-				(path "/bcbc40d7-fb2b-41a7-b279-0ddd126cbee8"
-					(reference "R48")
 					(unit 1)
 				)
 			)
