@@ -6,7 +6,7 @@ An overpowerd replacement board for Laing DDC3(.1) pumps
 I made this PCB, because I bought a DDC3.1 Pump, but it didnt work and I need a project for shipmas (a Hack Club YSWS) and had some parts left from old projects.
 
 ### What is on the board?
-It works with 5x6mm mosfets driven by a JSM6288Q (a FD6288Q clone) wich is controlled with Bluejay on an EFM8BB21. It will support the PCs 25kHz and Tacho signals (with code written in C running on another EFM8BB21)
+It works with 5x6mm mosfets driven by a three-phase gate driver (U1, listed as JSM6288Q1 in the BOM) wich is controlled with Bluejay on an EFM8BB21. It will support the PCs 25kHz and Tacho signals (with code written in C running on another EFM8BB21)
 
 ## PCB pictures:
 
@@ -43,18 +43,23 @@ Choose the one Gerber (_with_silkscreen includes the component labels, while the
 Assemble, and flash it with the firmware from the folder, BlueJay on the left one with the pads named x_BL and IO_firmware on the right one with the pads x_IO. (WIP)
 
 
-### BOM:
+### BOM
+
+[Detailed BOM (CSV)](BOM.csv)
 
 | Component | Qty | Cost (USD) |
 |---|---:|---:|
 | Resistors | 50 | $0.06 |
-| Capacitors | 21 | $0.76 |
-| MOSFETs | 6 | $5.17 |
-| Microcontrollers | 2 | $1.82 |
-| Gate driver | 1 | $0.48 |
-| Voltage regulator | 1 | $0.11 |
+| Capacitors | 21 | $0.43 |
+| MOSFETs | 6 | $5.19 |
+| Microcontrollers | 2 | $1.84 |
+| Gate driver | 1 | $0.60 |
+| Voltage regulator | 1 | $0.09 |
 | Diodes and NPN transistor | 4 | $0.17 |
-| PCB | 1 | $13 |
-| **Total** | **86** | **$21.57** |
+| **Components** | **85** | **$8.37** |
+| PCB (estimate) | 1 | $13.00 |
+| **Total** | **86** | **$21.37** |
+
+Estimates use LCSC unit prices from December 20, 2026 for one board. The total uses unrounded prices and excludes minimum order quantities, shipping and taxes. Leave D4 and R44–R46 unpopulated by default.
 
 You will need a flasher supporting the Silicon Labs C2 protocol, an Arduino Nano/Uno will work well.
