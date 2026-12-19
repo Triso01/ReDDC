@@ -30,6 +30,8 @@ It works with 5x6mm mosfets driven by a JSM6288Q (a FD6288Q clone) wich is contr
 
 ![Schematic](images/Blatt-01.png)
 
+You can take a look here: https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FTriso01%2FReDDC
+
 ## How to build it:
 
 ### Ordering the PCB:
