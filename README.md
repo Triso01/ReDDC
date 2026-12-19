@@ -47,17 +47,17 @@ Assemble, and flash it with the firmware from the folder, BlueJay on the left on
 
 [Detailed BOM with order quantities](BOM.csv) · [JLCPCB BOM](production/ReDDC-BOM.csv) · [JLCPCB CPL](production/ReDDC-CPL.csv)
 
-| Component | Qty per PCB | Cost per PCB | Min. order qty | Min. order cost |
-|---|---:|---:|---:|---:|---:|
-| Resistors | 50 | $0.06 | 600 | $0.63 |
-| Capacitors | 21 | $0.43 | 260 | $2.78 |
-| MOSFETs | 6 | $5.19 | 6 | $5.19 |
-| Microcontrollers | 2 | $1.84 | 2 | $1.84 |
-| Gate driver | 1 | $0.60 | 1 | $0.60 |
-| Voltage regulator | 1 | $0.09 | 5 | $0.43 |
-| Diodes and NPN transistor | 4 | $0.17 | 60 | $1.14 |
-| **Components (LCSC)** | **85** | **$8.37** | **934** | **$12.61** | **$31.97** |
-| PCB (JLCPCB estimate) | 1 | $13.00 | 1 | $13.00 | $9.02 |
-| **Total** | **86** | **$21.37** | **935** | **$25.61** | **$40.99** |
+| Component | Qty per PCB | MOQ | Cost for MOQ (USD) |
+|:---|---:|---:|---:|
+| Resistors | 50 | 600 | $0.63 |
+| Capacitors | 21 | 260 | $2.78 |
+| MOSFETs | 6 | 6 | $5.19 |
+| Microcontrollers | 2 | 2 | $1.84 |
+| Gate driver | 1 | 1 | $0.60 |
+| Voltage regulator | 1 | 5 | $0.43 |
+| Diodes and NPN transistor | 4 | 60 | $1.14 |
+| **Components (LCSC)** | **85** | **934** | **$12.61** |
+| PCB (JLCPCB estimate) | 1 | 1 | $13.00 |
+| **Total** | **86** | **935** | **$25.61** |
 
 All prices are in USD. MOQ is set by LCSC.
