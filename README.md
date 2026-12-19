@@ -58,8 +58,20 @@ Assemble, and flash it with the firmware from the folder, BlueJay on the left on
 | Diodes and NPN transistor | 4 | $0.17 |
 | **Components** | **85** | **$8.37** |
 | PCB (estimate) | 1 | $13.00 |
-| **Total** | **86** | **$21.37** |
+| **Estimated cost per board** | **86** | **$21.37** |
 
 Estimates use LCSC unit prices from December 20, 2026 for one board. The total uses unrounded prices and excludes minimum order quantities, shipping and taxes. Leave D4 and R44–R46 unpopulated by default.
+
+#### Order cost
+
+The full cart includes spare parts and minimum order quantities. Shipping and taxes apply once to this order.
+
+| Item | Cost (USD) |
+|---|---:|
+| LCSC cart | $15.72 |
+| PCB (estimate) | $13.00 |
+| Shipping | $31.97 |
+| Taxes | $9.02 |
+| **Estimated order total** | **$69.71** |
 
 You will need a flasher supporting the Silicon Labs C2 protocol, an Arduino Nano/Uno will work well.
