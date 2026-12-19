@@ -64,14 +64,12 @@ Estimates use LCSC unit prices from December 20, 2026 for one board. The total u
 
 #### Order cost
 
-The full cart includes spare parts and minimum order quantities. Shipping and taxes apply once to this order.
+The LCSC cart includes spare parts and minimum order quantities. All amounts are in USD.
 
-| Item | Cost (USD) |
-|---|---:|
-| LCSC cart | $15.72 |
-| PCB (estimate) | $13.00 |
-| Shipping | $31.97 |
-| Taxes | $9.02 |
-| **Estimated order total** | **$69.71** |
+| Supplier | Items | Shipping and taxes | Total |
+|---|---:|---:|---:|
+| LCSC (components) | $15.72 | $31.97 | $47.69 |
+| JLCPCB (PCB estimate) | $13.00 | $9.02 | $22.02 |
+| **Estimated total** | **$28.72** | **$40.99** | **$69.71** |
 
 You will need a flasher supporting the Silicon Labs C2 protocol, an Arduino Nano/Uno will work well.
