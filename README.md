@@ -58,6 +58,7 @@ Assemble, and flash it with the firmware from the folder, BlueJay on the left on
 | Diodes and NPN transistor | 4 | 60 | $1.14 |
 | **Components (LCSC)** | **85** | **934** | **$12.61** |
 | PCB (JLCPCB estimate) | 1 | 1 | $13.00 |
-| **Total** | **86** | **935** | **$25.61** |
+| Shipping, Customs & Duties | — | — | $40.99 |
+| **Total** | **86** | **935** | **$66.60** |
 
 All prices are in USD. MOQ is set by LCSC.
