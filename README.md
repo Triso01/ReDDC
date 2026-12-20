@@ -49,16 +49,20 @@ Assemble, and flash it with the firmware from the folder, BlueJay on the left on
 
 | Component | Qty per PCB | MOQ | Cost for MOQ (USD) |
 |:---|---:|---:|---:|
-| Resistors | 50 | 600 | $0.63 |
-| Capacitors | 21 | 260 | $2.78 |
+| Resistors | 50 | 600 | $0.57 |
+| Capacitors | 21 | 260 | $2.66 |
 | MOSFETs | 6 | 6 | $5.19 |
 | Microcontrollers | 2 | 2 | $1.84 |
 | Gate driver | 1 | 1 | $0.60 |
 | Voltage regulator | 1 | 5 | $0.43 |
-| Diodes and NPN transistor | 4 | 60 | $1.14 |
-| **Components (LCSC)** | **85** | **934** | **$12.61** |
+| Diodes and NPN transistor | 4 | 100 | $1.34 |
+| **Standard assembly** | **85** | **974** | **$12.63** |
+| Optional LED and resistors (DNP) | 4 | 200 | $0.41 |
+| **Components incl. DNP** | **89** | **1,174** | **$13.04** |
 | PCB (JLCPCB estimate) | 1 | 1 | $13.00 |
-| Shipping, Customs & Duties | — | — | $40.99 |
-| **Total** | **86** | **935** | **$66.60** |
+| Shipping, Customs & Duties (estimate) | — | — | $40.99 |
+| **Total incl. DNP** | **90** | **1,175** | **$67.03** |
+
+D4 and R44–R46 are optional. R44 shares the 100-piece pack listed under R43 and R53, so it adds no order cost.
 
 All prices are in USD. MOQ is set by LCSC.
